@@ -1,0 +1,11 @@
+{
+ "train": [
+  "BraTS19_TCIA01_378_1",
+  "BraTS19_CBICA_AWV_1",
+  "BraTS19_TCIA02_314_1",
+  "BraTS19_TCIA02_331_1"
+ ],
+ "val": [
+  "BraTS19_CBICA_BBG_1"
+ ]
+}
