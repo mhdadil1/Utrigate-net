@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data and generated files (too large, and the BraTS data license does not allow redistribution)
+MICCAI_BraTS_*/
+*.nii
+*.nii.gz
+cache/
+*.npy
+*.weights.h5
+*.h5
+checkpoints_utrigate_net/
+
+# Logs and local files
+*.log
+*.pid
+.vscode/
